@@ -1,0 +1,30 @@
+/* Curriculum-only components. The page shell and navigation use shared CSS. */
+.curriculum-page .section-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding-block: 14px; }
+.curriculum-page .section-nav a { font-weight: 600; font-size: .9rem; }
+.curriculum-page .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; }
+.curriculum-page .tile { background: var(--tint); padding: 18px; border-radius: 8px; }
+.curriculum-page .tag { font-size: .76rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 750; color: var(--accent); }
+.curriculum-page .module { border-top: 1px solid var(--border); padding: 22px 0; }
+.curriculum-page .module:last-child { padding-bottom: 0; }
+.curriculum-page .module h3 { font-size: 1.25rem; }
+.curriculum-page .module p { margin: 6px 0; }
+.curriculum-page table { width: 100%; border-collapse: collapse; }
+.curriculum-page td, .curriculum-page th { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.curriculum-page th { background: var(--tint); }
+.curriculum-page pre { background: var(--navy); color: #e6f0f5; padding: 18px; border-radius: 8px; overflow: auto; }
+.curriculum-page ul, .curriculum-page ol { padding-left: 22px; }
+.curriculum-page li { margin: 6px 0; }
+.curriculum-page .lesson-list { margin-top: 16px; padding: 14px 16px; background: var(--tint); border-radius: 8px; }
+.curriculum-page .lesson { grid-template-columns: 112px minmax(0, 1fr); padding: 12px 0; border-top: 1px solid var(--border); border-bottom: 0; }
+.curriculum-page .lesson-id { font-family: ui-monospace, monospace; color: var(--accent); font-size: .83rem; font-weight: 700; }
+.curriculum-page .lesson h4, .curriculum-page .lesson-list > h4 { font-size: .98rem; margin: 0 0 5px; }
+.curriculum-page .lesson p { font-size: .9rem; margin: 3px 0; }
+.curriculum-page .lesson p.muted { font-size: .85rem; }
+@media (max-width: 600px) {
+  .curriculum-page .lesson { grid-template-columns: 1fr; gap: 4px; }
+  .curriculum-page .lesson-list { padding: 12px; }
+}
+@media print {
+  .curriculum-page .section-nav { display: none; }
+  .curriculum-page .tile, .curriculum-page tr, .curriculum-page .lesson { break-inside: avoid; }
+}

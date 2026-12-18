@@ -7,14 +7,14 @@
   max-width: none;
   margin: 0;
   padding: 0;
-  background: #142638;
+  background: var(--navy);
   border-bottom: 1px solid #34495c;
   color: #fff;
 }
 .site-nav .site-nav-inner {
-  max-width: 1128px;
+  max-width: var(--page-width);
   margin: 0 auto;
-  padding: 12px 24px;
+  padding: 12px var(--page-gutter);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -57,7 +57,7 @@ html { scroll-padding-top: 86px; }
     align-items: flex-start;
     flex-direction: column;
     gap: 7px;
-    padding: 10px 16px;
+    padding: 10px var(--page-gutter);
   }
   .site-nav .site-links {
     gap: 4px;
