@@ -16,8 +16,7 @@
           "title": "From source code to executable",
           "status": "in_progress",
           "completed_on": null,
-          "evidence": "Assignment 001 passed (7/7). Successfully compiled and executed the first C++ program and verified exit status 0."
-        },
+          "evidence": "Assignments 001 and 002 passed. Practical assessment: 100%. Theoretical assessment: 90%. Overall assessment: 95%. Header inclusion clarification pending."        },
         {
           "id": "CPP-01-002",
           "title": "Types, initialization and input/output",
