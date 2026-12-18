@@ -1,0 +1,22 @@
+# Build products
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.dylib
+CMakeCache.txt
+CMakeFiles/
+# Local environment and private material
+.env
+.env.*
+private/
+references/
+*.pdf
+.DS_Store
+.vscode/
+*:Zone.Identifier

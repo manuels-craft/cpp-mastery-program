@@ -1,0 +1,391 @@
+{
+  "curriculum_version": "1.2",
+  "updated_at": null,
+  "milestones": [
+    {
+      "id": "01",
+      "title": "Toolchain and fundamentals",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-01-001",
+          "title": "From source code to executable",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-01-002",
+          "title": "Types, initialization and input/output",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-01-003",
+          "title": "Arrays and debugging",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Programming logic",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-02-001",
+          "title": "Operators and conversions",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-02-002",
+          "title": "Control flow and state",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-02-003",
+          "title": "Functions and callable behavior",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "References and memory",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-03-001",
+          "title": "Addresses, references and const",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-03-002",
+          "title": "Object lifetime and resource management",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-03-003",
+          "title": "Copy, move and exception safety",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Object-oriented design",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-04-001",
+          "title": "User-defined types and invariants",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-04-002",
+          "title": "Composition and runtime polymorphism",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-04-003",
+          "title": "Dependency injection and interfaces",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Generic programming",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-05-001",
+          "title": "Templates and casts",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-05-002",
+          "title": "Template constraints",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-05-003",
+          "title": "Template composition and packs",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Testing and ownership",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-06-001",
+          "title": "Test design and TDD",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-06-002",
+          "title": "Test frameworks and doubles",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-06-003",
+          "title": "Smart pointers and ownership",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Standard library and data structures",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-07-001",
+          "title": "Utilities and numeric reasoning",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-07-002",
+          "title": "Container selection and iteration",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-07-003",
+          "title": "Text parsing and views",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Files and algorithms",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-08-001",
+          "title": "Stream state and file I/O",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-08-002",
+          "title": "Filesystem operations",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-08-003",
+          "title": "Algorithms and complexity",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Concurrency",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-09-001",
+          "title": "Asynchronous work",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-09-002",
+          "title": "Shared state and synchronization",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-09-003",
+          "title": "Parallelism and cancellation",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Networking",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-10-001",
+          "title": "Protocols, endpoints and buffers",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-10-002",
+          "title": "Client/server and asynchronous I/O",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-10-003",
+          "title": "Network concurrency and lifecycle",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Application engineering",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-11-001",
+          "title": "Program lifecycle and configuration",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-11-002",
+          "title": "Builds and compilation",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-11-003",
+          "title": "Profiling and optimization",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Independent capstone",
+      "gate": {
+        "status": "not_assessed",
+        "score": null,
+        "evidence": null
+      },
+      "lessons": [
+        {
+          "id": "CPP-12-001",
+          "title": "Requirements and architecture",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-12-002",
+          "title": "Implementation and validation",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        },
+        {
+          "id": "CPP-12-003",
+          "title": "Independent delivery and defense",
+          "status": "not_started",
+          "completed_on": null,
+          "evidence": null
+        }
+      ]
+    }
+  ],
+  "sessions": []
+}
