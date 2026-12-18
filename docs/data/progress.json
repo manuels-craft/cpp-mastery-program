@@ -14,9 +14,9 @@
         {
           "id": "CPP-01-001",
           "title": "From source code to executable",
-          "status": "not_started",
+          "status": "in_progress",
           "completed_on": null,
-          "evidence": null
+          "evidence": "Assignment 001 passed (7/7). Successfully compiled and executed the first C++ program and verified exit status 0."
         },
         {
           "id": "CPP-01-002",
