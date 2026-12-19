@@ -14,9 +14,10 @@
         {
           "id": "CPP-01-001",
           "title": "From source code to executable",
-          "status": "in_progress",
-          "completed_on": null,
-          "evidence": "Assignments 001 and 002 passed. Practical assessment: 100%. Theoretical assessment: 90%. Overall assessment: 95%. Header inclusion clarification pending."        },
+          "status": "completed",
+          "completed_on": "2026-12-18",
+          "evidence": "Assignments 001 and 002 passed. Practical assessment: 100%. Theoretical assessment: 100%. Overall mastery: 100%."  
+        },
         {
           "id": "CPP-01-002",
           "title": "Types, initialization and input/output",
