@@ -1,13 +1,26 @@
-# CPP-01-002 — Types, initialization and input/output
+## Assignment 001 — Integer Types and Numerical Bases
 
-**Reference:** Ch. 1, pp. 13–21; Ch. 2, pp. 31–42; Ch. 16, pp. 523–532 (early reference)
+**Status:** Completed  
+**Date:** 2026-12-18  
+**Assessment:** 100%
 
-**Completion evidence:** Read two numeric inputs and print a calculated result; explain the types and reject invalid input.
+### Concepts mastered
 
-## My notes
+- Signed and unsigned integer types.
+- Platform-dependent integer sizes.
+- Binary, octal, decimal and hexadecimal literals.
+- Numerical representation versus stored value.
+- `printf()` format specifiers.
+- Literal percentage signs using `%%`.
+- Compilation with strict warning flags.
 
-## My approach
+### Validation
 
-## Tests and debugging
+- Successful C++20 compilation.
+- No compiler warnings or errors.
+- Correct program output.
+- Exit status: 0.
 
-## Reflection
+### Next concept
+
+Integer literal suffixes (`U`, `L`, `LL`).

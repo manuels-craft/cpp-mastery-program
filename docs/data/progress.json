@@ -14,16 +14,16 @@
         {
           "id": "CPP-01-001",
           "title": "From source code to executable",
-          "status": "completed",
+          "status": "mastered",
           "completed_on": "2026-12-18",
           "evidence": "Assignments 001 and 002 passed. Practical assessment: 100%. Theoretical assessment: 100%. Overall mastery: 100%."  
         },
         {
           "id": "CPP-01-002",
           "title": "Types, initialization and input/output",
-          "status": "not_started",
+          "status": "in_progress",
           "completed_on": null,
-          "evidence": null
+          "evidence": "Assignment 001 completed with 100% assessment. Integer types, numerical bases and formatted output mastered."
         },
         {
           "id": "CPP-01-003",
