@@ -1,46 +1,77 @@
 # CPP-01-001 — From source code to executable
 
-**Reference:** Ch. 1, pp. 4–13: program structure, toolchain and environment; Ch. 2, p. 37: escape sequences.
+**Milestone:** 01 — Toolchain and fundamentals
+**Reference:** Ch. 1, pp. 4–13; Ch. 2, p. 37.
+**Status:** Mastered
+**Completion date:** 2026-12-18
+**Overall assessment:** 100%
 
-**Status:** In progress
+## Objective
 
-**Completion evidence:** Compile and execute a C++ program from the terminal, inspect intermediate compilation stages, and verify the program's exit status.
+Understand the structure of a C++ program and how source code becomes an executable.
 
-## My notes
+## Assignment 001 — First C++ program
 
-- `#include <cstdio>` makes standard input/output declarations available to the compiler.
-- `main()` is the entry point of a C++ program.
-- `printf()` prints formatted output.
-- `\n` represents a newline.
-- `return 0` indicates successful program termination.
+**File:** `main.cpp`
+**Status:** Completed
 
-### Compilation toolchain
+### Concepts mastered
+
+- Basic C++ program structure.
+- Header inclusion using `#include`.
+- Standard input/output declarations through `<cstdio>`.
+- The `main()` function.
+- Formatted output using `printf()`.
+- Newline escape sequence `\n`.
+- Program termination using `return 0`.
+
+### Commands practiced
+
+```bash
+g++ main.cpp
+./a.out
+echo $?
+```
+
+### Validation
+
+- Successful compilation.
+- Correct program output.
+- Exit status: 0.
+
+## Assignment 002 — Compilation stages
+
+**Status:** Completed
+
+### Concepts mastered
 
 | Stage | Responsibility | Output |
 |---|---|---|
 | Preprocessor | Processes directives and includes headers | `.ii` |
 | Compiler | Translates preprocessed C++ into assembly | `.s` |
 | Assembler | Converts assembly into object code | `.o` |
-| Linker | Combines object code and resolves references | Executable |
-
-## My approach
-
-I created my first C++ program using `printf()` and compiled it using GCC in a Linux environment.
-
-I then explored each compilation stage independently to understand how source code becomes an executable.
+| Linker | Combines object code and resolves symbol references | Executable |
 
 ### Commands practiced
 
 ```bash
-g++ main.cpp
 g++ -E main.cpp -o main.ii
 g++ -S main.cpp
 g++ -c main.s -o main.o
 g++ main.o -o program
-g++ assessment.cpp -o assessment
+./program
+echo $?
 ```
 
-### Linux commands practiced
+### Concepts reinforced
+
+- Translation units versus object files.
+- Header inclusion versus symbol resolution.
+- Object files versus executables.
+- Compilation versus execution.
+- Source code changes require recompilation.
+
+## Linux commands practiced
 
 | Command | Purpose |
 |---|---|
@@ -48,32 +79,45 @@ g++ assessment.cpp -o assessment
 | `cd` | Navigate directories |
 | `less` | Inspect text files |
 | `file` | Identify file formats |
-| `cat` | Display source code |
-| `./assessment` | Execute a local program |
+| `cat` | Display file contents |
+| `rm` | Remove generated files |
+| `./program` | Execute a local program |
 | `echo $?` | Retrieve the previous command's exit status |
 
-## Tests and debugging
+## Final assessment
 
-- Resolved incorrect header inclusion.
-- Corrected newline formatting.
-- Resolved compilation errors caused by working in the wrong directory.
-- Learned the difference between compiling and executing a program.
-- Inspected preprocessed source, assembly, object code and executable formats.
-- Verified successful program termination using exit status `0`.
-
-### Assessment results
+**File:** `assessment.cpp`
 
 | Activity | Result |
 |---|---|
-| Assignment 001 — First C++ program | Passed |
-| Assignment 002 — Compilation stages | Passed |
+| Assignment 001 | Passed |
+| Assignment 002 | Passed |
+| Initial theoretical assessment | 60% |
 | Final practical assessment | 100% |
-| Final theoretical assessment | 60% — Reassessment required |
+| Final theoretical reassessment | 100% |
+| Overall mastery | 100% |
+
+## Tests and debugging
+
+- Corrected header inclusion.
+- Corrected newline formatting.
+- Resolved incorrect working directory issues.
+- Inspected intermediate compilation files.
+- Verified executable file formats.
+- Verified successful program termination.
+
+## Supporting documentation
+
+- `C++ Compilation Pipeline.pdf`
 
 ## Reflection
 
 I successfully created, compiled and executed my first C++ programs independently.
 
-I learned that compiling a program involves multiple stages and that modifying source code does not automatically update an existing executable.
+Through practical experimentation and reassessment, I developed a clear understanding of the compilation pipeline, translation units, object files and executables.
 
-I need to strengthen my understanding of header inclusion, the responsibilities of each compilation stage, and the differences between object files and executables before progressing to the next lesson.
+I can explain the responsibilities of each compilation stage and inspect its output independently.
+
+## Next lesson
+
+CPP-01-002 — Types, initialization and input/output.
